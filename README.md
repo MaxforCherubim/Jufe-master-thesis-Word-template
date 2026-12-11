@@ -2,7 +2,7 @@
 
 # 江西财经大学硕士毕业论文Word模板
 
-![GitHub License](https://custom-icon-badges.demolab.com/github/license/MaxforCherubim/Jxufe-master-thesis-Word-template?logo=law)
+![GitHub License](https://custom-icon-badges.demolab.com/github/license/MaxforCherubim/Jufe-master-thesis-Word-template?logo=law)
 
 为酱菜学子提供方便好用的硕士毕业论文Word模板
 
@@ -25,7 +25,7 @@
 
 > [!TIP]
 > Word本质上是一款排版工具
->   1. Word和LaTeX、Tpyst一样都是用来排版撰写高质量文档的
+>   1. Word和LaTeX、Typst一样都是用来排版撰写高质量文档的
 >   2. Word的使用门槛相对较低，所见即所得，不像LaTeX或Typst那样写代码进行排版的，也因此Word常出现莫名其妙的排版问题，难以分析找到原因
 
 - 整个论文流程涉及到的word模版有四个：
@@ -42,9 +42,11 @@
 - 点击下方下载按钮，单独下载对应docx文件
 - 送审前，使用**导师审阅版**导出的pdf
 - 送审时，（外审和万五审）使用**匿名封面**导出的pdf，替换导师审阅版导出的pdf的封面，再删除独创性声明/使用授权和致谢部分
-- 打印时，打印**无封面打印版**导出的pdf和**A3封皮**导出的pdf，再胶装
+- 最后答辩需要打印论文时，打印**无封面打印版**导出的pdf和**A3封皮**导出的pdf，再胶装
 
-    ![](https://custom-icon-badges.demolab.com/badge/下载导师审阅版-blue?style=for-the-badge&logo=download "文本测试") ![](https://custom-icon-badges.demolab.com/badge/下载匿名封面-blue?style=for-the-badge&logo=download "文本测试") ![](https://custom-icon-badges.demolab.com/badge/下载无封面打印版-blue?style=for-the-badge&logo=download "文本测试") ![](https://custom-icon-badges.demolab.com/badge/下载A3封皮-blue?style=for-the-badge&logo=download "文本测试")
+    [![](https://custom-icon-badges.demolab.com/badge/下载导师审阅版-blue?style=for-the-badge&logo=download)](https://github.com/MaxforCherubim/Jufe-master-thesis-Word-template/raw/main/导师审阅版.docx) [![](https://custom-icon-badges.demolab.com/badge/下载匿名封面-blue?style=for-the-badge&logo=download)](https://github.com/MaxforCherubim/Jufe-master-thesis-Word-template/raw/main/匿名封面.docx) [![](https://custom-icon-badges.demolab.com/badge/下载无封面打印版-blue?style=for-the-badge&logo=download)](https://github.com/MaxforCherubim/Jufe-master-thesis-Word-template/raw/main/无封面打印版.docx) [![](https://custom-icon-badges.demolab.com/badge/下载A3封皮-blue?style=for-the-badge&logo=download)](https://github.com/MaxforCherubim/Jufe-master-thesis-Word-template/raw/main/A3封皮.docx)
+
+> `江西财经大学硕士学位论文word模板.docx` 是带格式批注的源文件，仅供维护参考；下载请用上面四个已删批注的版本。
 
 ## 注意事项​
 
@@ -53,6 +55,7 @@
 3. 如果在使用过程中产生了疑问，请在[讨论区]创建相关讨论，我都会尽力解答的
 4. Word模版如果有Bug，或者有更好的排版方法请在Github上提交[issues]，我会及时修复或更新
 5. 校方可能会更新Word模版，如果与本项目Word模版出入过大，请及时反馈issues，或提交PR
+6. 如果标题旁看到 `{ TC ... }` 一类域代码，是Word打开了「显示隐藏文字」：文件→选项→显示→取消勾选「隐藏文字」。`Alt+F9` 只切换域代码，`Ctrl+Shift+8` 只切换编辑标记，都管不了隐藏文字
 
 ## 贡献指南​
 
@@ -72,10 +75,10 @@
 [回到顶部](#目录)
 
 <!-- 引用链接 -->
-[江西财经大学硕士毕业论文全流程]: https://github.com/MaxforCherubim/Jxufe-master-thesis-process
-[Github]: https://github.com/MaxforCherubim/Jxufe-master-thesis-Word-template
-[Gitee]: https://gitee.com/maxforcherubim/Jxufe-master-thesis-Word-template
-[讨论区]: https://github.com/MaxforCherubim/Jxufe-thesis-defence-Revealjs-template/discussions
-[issues]: https://github.com/MaxforCherubim/Jxufe-thesis-defence-Revealjs-template/issues
+[江西财经大学硕士毕业论文全流程]: https://github.com/MaxforCherubim/Jufe-master-thesis-process
+[Github]: https://github.com/MaxforCherubim/Jufe-master-thesis-Word-template
+[Gitee]: https://gitee.com/maxforcherubim/Jufe-master-thesis-Word-template
+[讨论区]: https://github.com/MaxforCherubim/Jufe-master-thesis-Word-template/discussions
+[issues]: https://github.com/MaxforCherubim/Jufe-master-thesis-Word-template/issues
 [章迎潭]: https://github.com/MaxforCherubim
 [马海强教授]: https://stat.jxufe.edu.cn/news-show-7166.html
